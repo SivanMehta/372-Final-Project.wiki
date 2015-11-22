@@ -1,13 +1,9 @@
 This is simply a console log of a working `create.sql` and `initialize.sql` files
 
 ```
-C:\Users\flyfi_000\Documents\School Work\2015 Fall\67-372 Database Systems\term project\372-Final-Project>psql -U postgres -f sql_scripts\create.sql
-Password for user postgres:
+$ psql -U postgres -f sql_scripts\create.sql
 DROP DATABASE
 CREATE DATABASE
-WARNING: Console code page (437) differs from Windows code page (1252)
-         8-bit characters might not work correctly. See psql reference
-         page "Notes for Windows users" for details.
 You are now connected to database "uber" as user "postgres".
 CREATE TABLE
 CREATE TABLE
@@ -21,11 +17,7 @@ ALTER TABLE
 ALTER TABLE
 ALTER TABLE
 
-C:\Users\flyfi_000\Documents\School Work\2015 Fall\67-372 Database Systems\term project\372-Final-Project>psql -U postgres -f sql_scripts\initialize.sql
-Password for user postgres:
-WARNING: Console code page (437) differs from Windows code page (1252)
-         8-bit characters might not work correctly. See psql reference
-         page "Notes for Windows users" for details.
+$ psql -U postgres -f sql_scripts\initialize.sql
 You are now connected to database "uber" as user "postgres".
 COPY 11
 COPY 7
@@ -33,11 +25,7 @@ COPY 12
 COPY 12
 COPY 24
 
-C:\Users\flyfi_000\Documents\School Work\2015 Fall\67-372 Database Systems\term project\372-Final-Project>psql -U postgres -f sql_scripts\show_all.sql
-Password for user postgres:
-WARNING: Console code page (437) differs from Windows code page (1252)
-         8-bit characters might not work correctly. See psql reference
-         page "Notes for Windows users" for details.
+$ psql -U postgres -f sql_scripts\show_all.sql
 You are now connected to database "uber" as user "postgres".
  userid | first_name |  last_name  |   picture    |   role
 --------+------------+-------------+--------------+----------
