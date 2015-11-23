@@ -1,6 +1,4 @@
-Key:
-
-Entity(**primary_key**, attribute, *foreign_key*)
+Key: Entity(**primary_key**, attribute, *foreign_key*)
 
 1. User(**userID**, first_name, last_name, picture, role)
 2. Car(carID, **userID**, make, model, year, color, picture, seats, status)
