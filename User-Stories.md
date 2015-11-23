@@ -1,4 +1,4 @@
-| As a <role> | I want to <goal> | So that I can |
+| As a ... | I want to ... | So that I can... |
 |-------------|------------------|---------------|
 |Driver|get a ride destination|deliver the passenger|
 |Driver|get pickup destination|pick up the passenger
