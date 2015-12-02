@@ -1,4 +1,4 @@
-This is the result a working test, which is just basically just running `test/test.sql` with crashing with no errors
+This is the result a working test, which is just basically just running `test/test.sql` without crashing with any errors
 
 ```
 $ psql -U postgres -f test/test.sql | grep ERROR
