@@ -4,7 +4,7 @@ This is simply a console log of a working test, which is just basically just run
 $ psql -U postgres -f test/test.sql | grep ERROR
 ```
 
-If all is working, you will simply see no output, otherwise the errors will be produced. If you choose to leave off the `| grep ERROR`, you will see more verbose output detailing each step of the test
+If all is working, you will simply see **no output**, otherwise the errors will be produced. If you choose to leave off the `| grep ERROR`, you will see more verbose output detailing each step of the test
 
 ```
 $ psql -U postgres -f test/test.sql
