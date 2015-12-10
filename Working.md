@@ -1,19 +1,20 @@
 This is the result a working test, which is just basically just running `test/test.sql` without crashing with any errors
 
 ```
-$ psql -U postgres -f test/test.sql | grep ERROR
+$ psql -f test/test.sql | grep ERROR
 ```
 
 If all is working, you will simply see **no output**, otherwise the errors will be produced. If you choose to leave off the `| grep ERROR`, you will see more verbose output detailing each step of the test
 
 ```
-$ psql -U postgres -f test/test.sql
+$ psql -f test/test.sql
+psql -f test/test.sql
 psql (9.4.1, server 9.4.4)
-You are now connected to database "postgres" as user "postgres".
+You are now connected to database "postgres" as user "Sivan".
 DROP DATABASE
 CREATE DATABASE
 psql (9.4.1, server 9.4.4)
-You are now connected to database "uber" as user "postgres".
+You are now connected to database "uber" as user "Sivan".
 CREATE FUNCTION
 CREATE FUNCTION
 CREATE FUNCTION
@@ -23,7 +24,7 @@ CREATE TABLE
 CREATE TABLE
 CREATE TABLE
 psql (9.4.1, server 9.4.4)
-You are now connected to database "uber" as user "postgres".
+You are now connected to database "uber" as user "Sivan".
 COPY 11
 COPY 5
 COPY 12
@@ -33,7 +34,7 @@ CREATE FUNCTION
 CREATE TRIGGER
 INSERT 0 1
 psql (9.4.1, server 9.4.4)
-You are now connected to database "uber" as user "skmehta".
+You are now connected to database "uber" as user "Sivan".
 Community Admin
 Get average rating for each driver
         name        | rating
